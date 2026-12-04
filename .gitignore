@@ -1,0 +1,5 @@
+.DS_Store
+# design mockups and their photo copies stay local
+design-options/
+photos/
+.vercel
