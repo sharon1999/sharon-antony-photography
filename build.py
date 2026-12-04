@@ -164,7 +164,7 @@ def cta(text="Planning something? Tell me your date.", btn="Check your date", hr
 
 # ---------- pages ----------
 def home():
-    strip = "".join(img_tag(ig(n)) for n in HOME_STRIP)
+    strip = "".join(img_tag(ig(n), eager=i < 4) for i, n in enumerate(HOME_STRIP))
     peeks = {"weddings": 73, "events": 11, "portraits": 165}
     rows = "".join(
         f'<a class="row" href="{k}.html"><b>{t}</b><span>{d}</span>{img_tag(ig(peeks[k]), cls="peek")}</a>'
