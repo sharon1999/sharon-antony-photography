@@ -19,7 +19,7 @@ INSTAGRAM = "https://www.instagram.com/canon_ishtam/"
 WEB3FORMS_KEY = ""  # paste the key here; until then the form points people to Instagram DM
 SITE_URL = "https://sharon-antony-photography.vercel.app"       # e.g. https://sharonantony.vercel.app, used for link previews
 
-WEDDINGS = [97, 76, 1, 100, 73, 188, 75, 164, 102, 98, 187, 163, 103, 70, 189, 105]
+WEDDINGS = [97, 76, 100, 73, 188, 75, 164, 102, 98, 187, 163, 103, 70, 189, 105]
 EVENTS = [4, 63, 55, 10, 272, 58, 11, 64, 7, 274, 60, 67, 273, 68]
 PORTRAITS = [214, 121, 118, 283, 126, 145, 165, 201, 124, 211, 149, 175, 270, 153, 213, 288,
              120, 156, 166, 202, 148, 215, 123, 252, 151, 271, 178, 269]
