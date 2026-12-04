@@ -307,7 +307,6 @@ def main():
     shutil.copy(ROOT / "reel01-exposure-triangle/brand/logo.png", OUT / "logo.png")
     shutil.copy(HERE / "src/site.css", OUT / "site.css")
     shutil.copy(HERE / "src/site.js", OUT / "site.js")
-    (OUT / "vercel.json").write_text(json.dumps({"cleanUrls": True}, indent=2))
     home()
     for k in GALLERIES:
         gallery(k)
